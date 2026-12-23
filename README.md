@@ -38,13 +38,13 @@ This project represents another step in my journey of learning PHP and Laravel d
 ## Screenshots
 
 Homepage
-![Homepage](./screenshots/homepage.png)
+![Homepage](./screenshots/homepage.PNG)
 
 About Page
-![About Page](./screenshots/about.png)
+![About Page](./screenshots/about-page.PNG)
 
 Contact Page
-![Contact Page](./screenshots/contact.png)
+![Contact Page](./screenshots/contact-page.PNG)
 
 Footer
-![Footer](./screenshots/footer.png)
+![Footer](./screenshots/footer.PNG)
