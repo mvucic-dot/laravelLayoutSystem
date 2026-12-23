@@ -1,14 +1,11 @@
-@extends("layout")
-
-@section("pageTitle")
-    Home page
-@endsection
-
-@section("pageContent")
-
-<div class="container">
-  <h1>Welcome</h1>
-    <p>The current time is {{ date("h:i:s") }}</p>
-</div>
-    
-@endsection
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+</body>
+</html>

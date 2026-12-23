@@ -1,13 +1,11 @@
-@extends("layout")
-
-@section("pageTitle")
-    Shop page
-@endsection
-
-@section("pageContent")
-
-<div class="container">
-   <h1>This is the shop page!</h1>
-</div>
-    
-@endsection
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+</head>
+<body>
+    <h1>Shop</h1>
+</body>
+</html>
