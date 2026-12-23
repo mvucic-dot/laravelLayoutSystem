@@ -14,6 +14,6 @@ Route::get("about", function () {
     return view("about");
 });
 
-Route::get("contcat", function () {
-    return view("contcat");
+Route::get("contact", function () {
+    return view("contact");
 });
