@@ -34,3 +34,13 @@ During this project, I practiced and learned:
 The purpose of this project was to gain practical experience with Laravel's view system, understand code organization, and learn how to build a consistent and responsive user interface using Bootstrap 5.
 
 This project represents another step in my journey of learning PHP and Laravel development.
+
+##Screenshots
+
+Homepage
+
+About Page
+
+Contact Page
+
+Footer
