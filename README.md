@@ -35,12 +35,16 @@ The purpose of this project was to gain practical experience with Laravel's view
 
 This project represents another step in my journey of learning PHP and Laravel development.
 
-##Screenshots
+## Screenshots
 
 Homepage
+![Homepage](./screenshots/homepage.png)
 
 About Page
+![About Page](./screenshots/about.png)
 
 Contact Page
+![Contact Page](./screenshots/contact.png)
 
 Footer
+![Footer](./screenshots/footer.png)
